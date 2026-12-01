@@ -1,0 +1,95 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+.top {
+    padding: 25px;
+    background-color: #0a0a0a;
+}
+
+.top h1 {
+    color: gold;
+    font-size: 38px;
+    text-shadow: 0 0 15px gold;
+}
+
+.top p {
+    color: silver;
+    letter-spacing: 3px;
+}
+
+.nav {
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-top: 1px solid gold;
+    border-bottom: 1px solid gold;
+}
+
+.nav a {
+    color: gold;
+    text-decoration: none;
+    margin: 20px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px gold;
+}
+
+.contact-intro {
+    padding: 40px 20px;
+}
+
+.contact-intro h1 {
+    color: gold;
+    font-size: 35px;
+    text-shadow: 0 0 12px gold;
+}
+
+.contact-intro p {
+    color: silver;
+    font-size: 18px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+}
+
+.contact-card {
+    background-color: #151515;
+    border: 1px solid gold;
+    border-radius: 15px;
+    width: 240px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px gold;
+}
+
+.contact-card h2 {
+    color: gold;
+    font-size: 22px;
+}
+
+.contact-card p {
+    color: silver;
+    line-height: 1.6;
+}
+
+.footer {
+    background-color: black;
+    color: silver;
+    text-align: center;
+    border-top: 1px solid gold;
+}

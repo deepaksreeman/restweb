@@ -441,158 +441,94 @@ menu.html
     </body>
 </html>
 ```
-admin.css
+menu.css
 ```
-body {
+body{
     background-color: black;
     color: white;
     font-family: Arial;
     text-align: center;
-    margin: 0;
+    margin:0;
 }
-
-.top {
-    padding: 25px;
-    background-color: #0a0a0a;
+.header{
+    padding:25px;
 }
-
-.top h1 {
-    color: gold;
-    font-size: 38px;
+.header h1{
+    color:gold;
+    letter-spacing: 5px;
     text-shadow: 0 0 15px gold;
 }
-
-.top p {
-    color: silver;
-    letter-spacing: 3px;
+.header p{
+    color:silver;
+    letter-spacing:3px;
 }
-.admin {
-  background-size: cover;
-  background-position: center;
-}
-
-
-.nav {
+.nav{
     background-color: #1a1a1a;
-    padding: 15px;
-    border-top: 1px solid gold;
+    padding:15px;
+    border-top: 1px  solid gold;
     border-bottom: 1px solid gold;
 }
-
-.nav a {
-    color: gold;
+.nav a{
+    color:gold;
     text-decoration: none;
-    margin: 20px;
-    transition: 0.3s;
+    margin:20px;
 }
-
-.nav a:hover {
-    color: white;
+.nav a:hover{
+    color:white;
     text-shadow: 0 0 10px gold;
 }
-
-.admin {
-    padding: 40px 20px;
+.main{
+    padding:40px;
+}
+.main h2{
+    color:gold;
+    letter-spacing: 4px;
+}
+.menu-section {
+    padding: 40px;
+    text-align: center;
 }
 
-.admin h1 {
+.menu-section h2 {
     color: gold;
-    font-size: 35px;
-    text-shadow: 0 0 12px gold;
+    font-size: 32px;
+    margin-bottom: 30px;
 }
 
-.admin p {
-    color: silver;
-    font-size: 18px;
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
 }
 
-.admin-members {
-    padding: 30px;
-}
-
-.admin-members > h1 {
-    color: gold;
-    margin-bottom: 35px;
-}
-
-.members {
-    display: inline-block;
-    background-color: #151515;
+.menu-item {
+    background-color: #1a1a1a;
     border: 1px solid gold;
     border-radius: 15px;
-    width: 260px;
-    padding: 20px;
-    margin: 15px;
-    vertical-align: top;
+    padding: 25px;
+    width: 250px;
     transition: 0.3s;
 }
 
-.members:hover {
+.menu-item:hover {
     transform: scale(1.05);
     box-shadow: 0 0 20px gold;
 }
 
-.members img {
-    width: 100%;
-    height: 260px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.members h1 {
-    color: gold;
+.menu-item h3 {
+    color: white;
     font-size: 22px;
 }
 
-.members p {
+.menu-item p {
     color: silver;
-    font-size: 17px;
+    line-height: 1.6;
 }
 
-.standards {
-    padding: 35px;
-    margin: 30px;
-    background-color: #111;
-    border-top: 1px solid gold;
-    border-bottom: 1px solid gold;
-}
-
-.standards p {
-    display: inline-block;
+.menu-item h4 {
     color: gold;
-    background-color: #1a1a1a;
-    border: 1px solid #806b24;
-    border-radius: 10px;
-    padding: 20px;
-    margin: 10px;
-    transition: 0.3s;
-}
-
-.standards p:hover {
-    box-shadow: 0 0 15px gold;
-    color: white;
-}
-.standards h1{
-    color:goldenrod;
-    font-size: 25px;
-}
-
-.info {
-    padding: 30px;
-    margin: 30px;
-    background-color: #151515;
-    border: 1px solid gold;
-    border-radius: 15px;
-}
-
-.info p {
-    color: silver;
-    font-size: 17px;
-    line-height: 1.8;
-}
-.info h1{
-    color: goldenrod;
-    font-size: 25px;
+    font-size: 20px;
 }
 
 footer {
@@ -600,6 +536,14 @@ footer {
     color: silver;
     text-align: center;
     border-top: 1px solid gold;
+}
+.menu-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
 }
 ```
 admin.html

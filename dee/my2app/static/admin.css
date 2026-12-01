@@ -1,4 +1,5 @@
 body {
+    background-image: url(images/restaurant.jpg.jpg);
     background-color: black;
     color: white;
     font-family: Arial;
@@ -8,7 +9,7 @@ body {
 
 .top {
     padding: 25px;
-    background-color: #0a0a0a;
+    background-color: black;
 }
 
 .top h1 {
@@ -21,14 +22,14 @@ body {
     color: silver;
     letter-spacing: 3px;
 }
+
 .admin {
-  background-size: cover;
-  background-position: center;
+    background-size: cover;
+    background-position: center;
 }
 
-
 .nav {
-    background-color: #1a1a1a;
+    background-color: black;
     padding: 15px;
     border-top: 1px solid gold;
     border-bottom: 1px solid gold;
@@ -38,12 +39,6 @@ body {
     color: gold;
     text-decoration: none;
     margin: 20px;
-    transition: 0.3s;
-}
-
-.nav a:hover {
-    color: white;
-    text-shadow: 0 0 10px gold;
 }
 
 .admin {
@@ -65,26 +60,20 @@ body {
     padding: 30px;
 }
 
-.admin-members > h1 {
+.admin-members  h1 {
     color: gold;
     margin-bottom: 35px;
 }
 
 .members {
     display: inline-block;
-    background-color: #151515;
+    background-color: black;
     border: 1px solid gold;
     border-radius: 15px;
     width: 260px;
     padding: 20px;
     margin: 15px;
     vertical-align: top;
-    transition: 0.3s;
-}
-
-.members:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 20px gold;
 }
 
 .members img {
@@ -120,15 +109,10 @@ body {
     border-radius: 10px;
     padding: 20px;
     margin: 10px;
-    transition: 0.3s;
 }
 
-.standards p:hover {
-    box-shadow: 0 0 15px gold;
-    color: white;
-}
-.standards h1{
-    color:goldenrod;
+.standards h1 {
+    color: goldenrod;
     font-size: 25px;
 }
 
@@ -145,7 +129,8 @@ body {
     font-size: 17px;
     line-height: 1.8;
 }
-.info h1{
+
+.info h1 {
     color: goldenrod;
     font-size: 25px;
 }

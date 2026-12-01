@@ -56,7 +56,6 @@ home.html
         </div>
 
         <div class="hero">
-           
             <p class="welcome">WELCOME TO</p>
 
             <h1>Café'd Royale</h1>
@@ -95,13 +94,8 @@ home.html
                     <h2>Premium Dining Experience</h2>
                     <p>Dine in elegance, savour the luxury.</p>
                 </div>
-
             </div>
-
-
         </div>
-
-       
 
         <footer>
             <p>© Deepak Sreeman S | 26003612</p>
@@ -112,6 +106,7 @@ home.html
 home.css
 ```
 body {
+    background-image: url(images/restaurant.jpg.jpg);
     background-color: black;
     color: ivory;
     font-family: Arial;
@@ -159,8 +154,6 @@ body {
     color: silver;
     letter-spacing: 3px;
 }
-/* NAVIGATION */
-
 .nav {
     background-color: black;
     border-top: 1px solid gold;
@@ -183,9 +176,7 @@ body {
     box-shadow: 0px 0px 10px gold;
 }
 .hero {
-  background-image: 
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.1), black), 
-    url('/static/images/restaurant.jpg');
+  background-image: url('/static/images/restaurant.jpg');
   background-size: cover;
   background-position: center;
 }
@@ -241,8 +232,6 @@ body {
     font-size: 35px;
     text-shadow: 0px 0px 10px goldenrod;
 }
-
-
 .cards {
     display: flex;
     justify-content: center;
@@ -279,6 +268,7 @@ body {
 }
 
 footer {
+    background-color: black;
     border-top: 1px solid gold;
     color: silver;
     text-align: center;
@@ -308,7 +298,7 @@ menu.html
             <a href="contact.html">Contact</a>
         </div>
 
-        <div class="main" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), black), url('/static/images/restaurant.jpg.jpg'); background-size: cover; background-position: center;">
+        <div class="main">
             <h2>OUR ROYAL MENU</h2>
             <p>Discover a taste crafted for royalty.</p>
         </div>
@@ -372,7 +362,6 @@ menu.html
 
             </div>
         </div>
-
 
         <div class="menu-section">
             <h2>Desserts</h2>
@@ -444,6 +433,7 @@ menu.html
 menu.css
 ```
 body{
+    background-image: url(images/restaurant.jpg.jpg);
     background-color: black;
     color: white;
     font-family: Arial;
@@ -488,20 +478,17 @@ body{
     padding: 40px;
     text-align: center;
 }
-
 .menu-section h2 {
     color: gold;
     font-size: 32px;
     margin-bottom: 30px;
 }
-
 .menu-container {
     display: flex;
     justify-content: center;
     gap: 25px;
     flex-wrap: wrap;
 }
-
 .menu-item {
     background-color: #1a1a1a;
     border: 1px solid gold;
@@ -510,7 +497,6 @@ body{
     width: 250px;
     transition: 0.3s;
 }
-
 .menu-item:hover {
     transform: scale(1.05);
     box-shadow: 0 0 20px gold;
@@ -520,7 +506,6 @@ body{
     color: white;
     font-size: 22px;
 }
-
 .menu-item p {
     color: silver;
     line-height: 1.6;
@@ -530,7 +515,6 @@ body{
     color: gold;
     font-size: 20px;
 }
-
 footer {
     background-color: black;
     color: silver;
@@ -568,7 +552,7 @@ admin.html
             <a href="contact.html">Contact</a>
         </div>
 
-        <div class="admin" class="hero" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), black), url('/static/images/restaurant.jpg.jpg'); background-size: cover; background-position: center;">
+        <div class="admin">
             <h1>OUR TEAM</h1>
             <p>Behind the Excellence of Cafe'd Royale</p>
         </div>
@@ -640,16 +624,16 @@ admin.html
 admin.css
 ```
 body {
+    background-image: url(images/restaurant.jpg.jpg);
     background-color: black;
     color: white;
     font-family: Arial;
     text-align: center;
     margin: 0;
 }
-
 .top {
     padding: 25px;
-    background-color: #0a0a0a;
+    background-color: black;
 }
 
 .top h1 {
@@ -657,19 +641,17 @@ body {
     font-size: 38px;
     text-shadow: 0 0 15px gold;
 }
-
 .top p {
     color: silver;
     letter-spacing: 3px;
 }
+
 .admin {
-  background-size: cover;
-  background-position: center;
+    background-size: cover;
+    background-position: center;
 }
-
-
 .nav {
-    background-color: #1a1a1a;
+    background-color: black;
     padding: 15px;
     border-top: 1px solid gold;
     border-bottom: 1px solid gold;
@@ -679,14 +661,7 @@ body {
     color: gold;
     text-decoration: none;
     margin: 20px;
-    transition: 0.3s;
 }
-
-.nav a:hover {
-    color: white;
-    text-shadow: 0 0 10px gold;
-}
-
 .admin {
     padding: 40px 20px;
 }
@@ -701,31 +676,23 @@ body {
     color: silver;
     font-size: 18px;
 }
-
 .admin-members {
     padding: 30px;
 }
 
-.admin-members > h1 {
+.admin-members  h1 {
     color: gold;
     margin-bottom: 35px;
 }
-
 .members {
     display: inline-block;
-    background-color: #151515;
+    background-color: black;
     border: 1px solid gold;
     border-radius: 15px;
     width: 260px;
     padding: 20px;
     margin: 15px;
     vertical-align: top;
-    transition: 0.3s;
-}
-
-.members:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 20px gold;
 }
 
 .members img {
@@ -734,7 +701,6 @@ body {
     object-fit: cover;
     border-radius: 10px;
 }
-
 .members h1 {
     color: gold;
     font-size: 22px;
@@ -744,7 +710,6 @@ body {
     color: silver;
     font-size: 17px;
 }
-
 .standards {
     padding: 35px;
     margin: 30px;
@@ -761,18 +726,11 @@ body {
     border-radius: 10px;
     padding: 20px;
     margin: 10px;
-    transition: 0.3s;
 }
-
-.standards p:hover {
-    box-shadow: 0 0 15px gold;
-    color: white;
-}
-.standards h1{
-    color:goldenrod;
+.standards h1 {
+    color: goldenrod;
     font-size: 25px;
 }
-
 .info {
     padding: 30px;
     margin: 30px;
@@ -780,17 +738,15 @@ body {
     border: 1px solid gold;
     border-radius: 15px;
 }
-
 .info p {
     color: silver;
     font-size: 17px;
     line-height: 1.8;
 }
-.info h1{
+.info h1 {
     color: goldenrod;
     font-size: 25px;
 }
-
 footer {
     background-color: black;
     color: silver;
@@ -821,7 +777,7 @@ contact.html
             <a href="contact.html">Contact</a>
         </div>
 
-        <div class="contact-intro" class="hero" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), black), url('/static/images/restaurant.jpg.jpg'); background-size: cover; background-position: center;">
+        <div class="contact-intro">
             <h1>CONTACT THE ROYAL TEAM</h1>
             <p>We'd love to hear from you. Your experience matters to us.</p>
         </div>
@@ -864,6 +820,7 @@ contact.html
 contact.css
 ```
 body {
+    background-image: url(images/restaurant.jpg.jpg);
     background-color: black;
     color: white;
     font-family: Arial;
@@ -885,7 +842,6 @@ body {
     color: silver;
     letter-spacing: 3px;
 }
-
 .nav {
     background-color: #1a1a1a;
     padding: 15px;
@@ -914,7 +870,6 @@ body {
     font-size: 35px;
     text-shadow: 0 0 12px gold;
 }
-
 .contact-intro p {
     color: silver;
     font-size: 18px;
@@ -936,7 +891,6 @@ body {
     padding: 25px;
     transition: 0.3s;
 }
-
 .contact-card:hover {
     transform: scale(1.05);
     box-shadow: 0 0 20px gold;
@@ -946,12 +900,10 @@ body {
     color: gold;
     font-size: 22px;
 }
-
 .contact-card p {
     color: silver;
     line-height: 1.6;
 }
-
 .footer {
     background-color: black;
     color: silver;
@@ -960,16 +912,6 @@ body {
 }
 ```
 ## OUTPUT:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
-![alt text](image-4.png)
-![alt text](image-5.png)
-![alt text](image-6.png)
-![alt text](image-7.png)
-![alt text](image-8.png)
-![alt text](image-9.png)
-![alt text](image-10.png)
+
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.

@@ -171,7 +171,6 @@ body{
 }
 .menu-button{
     border-radius: 4px;
-    display: inline-block;
     background-color: goldenrod;
     color: black;
     padding: 12px 25px;

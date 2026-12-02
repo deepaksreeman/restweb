@@ -1,171 +1,115 @@
-body {
+body{
     background-image: url(images/restaurant.jpg.jpg);
     background-color: black;
-    color: ivory;
-    font-family: Arial;
+    color: gold;
+    margin: 0;
     text-align: center;
-    margin: 0;
 }
-.brand {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
-
-.logo {
-    border-right: 2px solid gold;
-    padding: 10px 25px;
-}
-
-.logo h1 {
-    color: gold;
-    font-family: Georgia;
-    font-size: 40px;
-    margin: 0;
-    text-shadow: 0px 0px 15px gold;
-}
-
-.crown {
-    color: gold;
-    font-size: 25px;
-    margin: 0;
-}
-
-.brand-name {
-    padding: 20px;
-}
-
-.brand-name h1 {
-    color: gold;
-    font-family: Georgia;
-    font-size: 35px;
-    text-shadow: 0px 0px 10px gold;
-}
-
-.brand-name p {
-    color: silver;
-    letter-spacing: 3px;
-}
-.nav {
+.brand{
     background-color: black;
-    border-top: 1px solid gold;
-    border-bottom: 1px solid gold;
-    padding: 15px;
+    padding: 20px;
 }
-
-.nav a {
+.logo{
+    color: goldenrod;
+}
+.logo h1{
+    font-size: 35px;
+    margin: 0;
+}
+.crown{
+    font-size: 30px;
+    margin: 0;
+}
+.brand-name h1{
     color: gold;
-    margin: 15px;
-    padding: 10px;
-    display: inline-block;
-    text-decoration: none;
-}
-
-.nav a:hover {
-    background-color: darkred;
-    color: white;
-    border-radius: 5px;
-    box-shadow: 0px 0px 10px gold;
-}
-.hero {
-  background-image: url('/static/images/restaurant.jpg');
-  background-size: cover;
-  background-position: center;
-}
-
-
-.hero h1 {
-    color: gold;
-    font-family: Georgia;
-    font-size: 60px;
-    letter-spacing: 5px;
-    text-shadow: 0px 0px 20px gold;
-}
-
-.hero h2 {
-    color: silver;
+    font-size: 38px;
+    margin: 5px;
     letter-spacing: 3px;
 }
-
-.welcome {
-    color: goldenrod;
+.brand-name p{
+    color: tan;
+}
+.nav{
+    border-bottom: 1px solid gold;
+    border-top: 1px solid gold;
+    background-color: darkred;
+    padding: 18px;
+}
+.nav a{
+    color: gold;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 17px;
+}
+.hero{
+    font-size: medium;
+    padding: 65px 20px;
+    border-bottom: 2px solid goldenrod;
+}
+.welcome{
     letter-spacing: 5px;
 }
-
-.tagline {
+.hero h1{
     color: gold;
-    font-size: 22px;
+    font-size: 50px;
 }
-.menu-button {
-    display: inline-block;
+.hero h2{
+    color: khaki;
+    font-style: italic;
+}
+.hero p{
+    color: tan;
+    font-size: 17px;
+}
+.tagline{
     color: gold;
-    background-color: darkred;
-    border: 1px solid gold;
-    border-radius: 30px;
-    padding: 12px 30px;
+}
+.menu-button{
+    border-radius: 4px;
+    display: inline-block;
+    background-color: goldenrod;
+    color: black;
+    padding: 12px 25px;
     margin: 20px;
     text-decoration: none;
-    box-shadow: 0px 0px 10px goldenrod;
+    border: 1px solid gold;
 }
-
-.menu-button:hover {
-    color: white;
-    background-color: black;
-    box-shadow: 0px 0px 20px gold;
+.highilights{
+    padding: 35px 15px;
 }
-
-.highlights {
-    padding: 30px;
-}
-
-.highlights > h2 {
+.highilights h2{
     color: gold;
-    font-family: Georgia;
-    font-size: 35px;
-    text-shadow: 0px 0px 10px goldenrod;
+    font-size: 30px;
 }
-
-
-.cards {
+.cards{
+    text-align: center;
     display: flex;
-    justify-content: center;
-    padding: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
-
-.card {
+.card{
+    border-radius:15px ;
     background-color: black;
     border: 1px solid goldenrod;
-    border-radius: 15px;
-    padding: 25px;
-    margin: 15px;
-    width: 300px;
-    box-shadow: 0px 0px 10px goldenrod;
+    width: 260px;
+    padding: 15px;
+    margin: 12px;
 }
-
-.card h3 {
+.card h3{
     color: gold;
-    font-size: 35px;
+    font-size: 30px;
 }
-
-.card h2 {
-    color: goldenrod;
-    font-family: Georgia;
+.card h2{
+    font-size: 21px;
 }
-
-.card p {
-    color: silver;
-    line-height: 1.6;
+.card p{
+    color: tan;
 }
-.card:hover {
-    background-color: darkred;
-    box-shadow: 0px 0px 20px gold;
-}
-
-footer {
+footer{
     background-color: black;
-    border-top: 1px solid gold;
-    color: silver;
-    text-align: center;
-    margin-top: 30px;
+    color: goldenrod;
+    padding: 15px;
+    border-top: 1px solid goldenrod;
 }
